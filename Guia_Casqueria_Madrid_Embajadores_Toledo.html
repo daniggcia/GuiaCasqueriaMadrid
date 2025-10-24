@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guía de Casquería • Embajadores / Calle Toledo • Madrid</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+<style>
+  body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; margin: 0; }
+  header { padding: 24px 20px; background: #111; color: white; }
+  h1 { margin: 0 0 8px; font-size: 28px; }
+  .subtitle { opacity: .8; }
+  #map { height: 55vh; width: 100%; }
+  .container { max-width: 1100px; margin: 0 auto; padding: 16px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .card { border: 1px solid #e5e7eb; border-radius: 14px; overflow: hidden; box-shadow: 0 2px 10px rgba(0,0,0,0.06); background: white; }
+  .card img { width: 100%; height: 180px; object-fit: cover; display: block; }
+  .card .content { padding: 12px 14px 16px; }
+  .card h3 { margin: 0 0 6px; font-size: 18px; }
+  .addr { color: #555; font-size: 14px; margin-bottom: 6px; }
+  .desc { font-size: 14px; color: #222; }
+  .actions a { display: inline-block; margin-right: 8px; margin-top: 8px; font-size: 13px; text-decoration: none; padding: 6px 10px; border-radius: 10px; border: 1px solid #ddd; }
+  footer { color: #666; font-size: 13px; padding: 16px; }
+  .note { background:#fff7ed; border:1px solid #fed7aa; color:#9a3412; padding:10px 12px; border-radius:10px; margin: 14px 0; }
+</style>
+</head>
+<body>
+<header>
+  <div class="container">
+    <h1>Guía castiza de casquería</h1>
+    <div class="subtitle">Zona Calle de Toledo, Embajadores y alrededores — Madrid</div>
+  </div>
+</header>
+<div id="map"></div>
+<div class="container">
+  <div class="note">⚠️ Marcadores aproximados cuando no hay coordenadas públicas verificadas.
+  Para la ubicación exacta, usa “Cómo llegar”.</div>
+  <div class="grid">
+
+    <div class="card">
+      <img src="https://s2.elespanol.com/2019/05/03/cocinillas/actualidad-gastronomica/actualidad_gastronomica_395720847_121914442_1706x960.jpg" alt="Bar La Paloma">
+      <div class="content">
+        <h3>Bar La Paloma</h3>
+        <div class="addr">Calle de Toledo 85, 28005 Madrid</div>
+        <div class="desc">Bar castizo célebre por sus bocadillos de gallinejas y entresijos.</div>
+        <div class="actions">
+          <a href="https://www.google.com/maps/search/?api=1&query=Calle%20de%20Toledo%2085%2C%2028005%20Madrid" target="_blank" rel="noopener">Cómo llegar</a>
+        </div>
+      </div>
+    </div>
+    
+    <div class="card">
+      <img src="https://gallinejasenriqueta.es/wp-content/uploads/2022/12/27022021-_DSC0406.jpg" alt="Casa Enriqueta">
+      <div class="content">
+        <h3>Casa Enriqueta</h3>
+        <div class="addr">Calle del General Ricardos 19, 28019 Madrid</div>
+        <div class="desc">Histórica taberna de casquería: gallinejas, entresijos y callos.</div>
+        <div class="actions">
+          <a href="https://www.google.com/maps/search/?api=1&query=Calle%20del%20General%20Ricardos%2019%2C%2028019%20Madrid" target="_blank" rel="noopener">Cómo llegar</a>
+        </div>
+      </div>
+    </div>
+    
+    <div class="card">
+      <img src="https://guiadelocio.es/madrid/wp-content/uploads/sites/2/2023/05/2019-06-06.jpg" alt="El Mirador de San Isidro">
+      <div class="content">
+        <h3>El Mirador de San Isidro</h3>
+        <div class="addr">Calle de Toledo 171, 28005 Madrid</div>
+        <div class="desc">Restaurante tradicional madrileño con casquería y platos castizos.</div>
+        <div class="actions">
+          <a href="https://www.google.com/maps/search/?api=1&query=Calle%20de%20Toledo%20171%2C%2028005%20Madrid" target="_blank" rel="noopener">Cómo llegar</a>
+        </div>
+      </div>
+    </div>
+    
+    <div class="card">
+      <img src="https://media-cdn.tripadvisor.com/media/photo-s/17/33/9d/3d/oreja-con-salsa-brava.jpg" alt="Los Chicos (Embajadores)">
+      <div class="content">
+        <h3>Los Chicos (Embajadores)</h3>
+        <div class="addr">Calle de Embajadores 133, 28045 Madrid</div>
+        <div class="desc">Cervecería popular; famosa por su oreja a la plancha (espíritu casquero).</div>
+        <div class="actions">
+          <a href="https://www.google.com/maps/search/?api=1&query=Calle%20de%20Embajadores%20133%2C%2028045%20Madrid" target="_blank" rel="noopener">Cómo llegar</a>
+        </div>
+      </div>
+    </div>
+    
+    <div class="card">
+      <img src="https://imagenes.elpais.com/resizer/v2/E5Y22YY2KF2M26XWRTSUIJBGFY.jpg?width=1200" alt="Freiduría de Gallinejas (Embajadores)">
+      <div class="content">
+        <h3>Freiduría de Gallinejas (Embajadores)</h3>
+        <div class="addr">Calle de Embajadores 84, 28012 Madrid</div>
+        <div class="desc">Referente histórico de gallinejas y entresijos. (Comprueba si sigue abierto).</div>
+        <div class="actions">
+          <a href="https://www.google.com/maps/search/?api=1&query=Calle%20de%20Embajadores%2084%2C%2028012%20Madrid" target="_blank" rel="noopener">Cómo llegar</a>
+        </div>
+      </div>
+    </div>
+    
+    <div class="card">
+      <img src="https://mercadosantamariadelacabeza.es/wp-content/uploads/2025/06/casqueria-luis-higado.webp" alt="Casquería Luis (Mercado de Sta. María de la Cabeza)">
+      <div class="content">
+        <h3>Casquería Luis (Mercado de Sta. María de la Cabeza)</h3>
+        <div class="addr">P.º de Sta. María de la Cabeza 41, 28045 Madrid</div>
+        <div class="desc">Puesto para comprar casquería fresca: mollejas, lengua, oreja, etc.</div>
+        <div class="actions">
+          <a href="https://www.google.com/maps/search/?api=1&query=P.%C2%BA%20de%20Sta.%20Mar%C3%ADa%20de%20la%20Cabeza%2041%2C%2028045%20Madrid" target="_blank" rel="noopener">Cómo llegar</a>
+        </div>
+      </div>
+    </div>
+    
+    <div class="card">
+      <img src="https://latasqueria.com/wp-content/uploads/2024/06/EMFR9454.jpg" alt="La Tasquería (experiencia gourmet)">
+      <div class="content">
+        <h3>La Tasquería (experiencia gourmet)</h3>
+        <div class="addr">Calle de Modesto Lafuente 82, 28003 Madrid</div>
+        <div class="desc">Casquería de autor con estrella Repsol; platos creativos con vísceras.</div>
+        <div class="actions">
+          <a href="https://www.google.com/maps/search/?api=1&query=Calle%20de%20Modesto%20Lafuente%2082%2C%2028003%20Madrid" target="_blank" rel="noopener">Cómo llegar</a>
+        </div>
+      </div>
+    </div>
+    
+    <div class="card">
+      <img src="https://estaticos.esmadrid.com/cdn/farfuture/vP5DT5xV0tvPaVTzq9O6JLff-93lWiTzqEm164nVlqg/mtime:1646729417/sites/default/files/styles/content_type_full/public/recursosturisticos/restaurantes/casa_ricardo_1399504601.873.png" alt="Casa Ricardo">
+      <div class="content">
+        <h3>Casa Ricardo</h3>
+        <div class="addr">Calle de Fernando el Católico 31, 28015 Madrid</div>
+        <div class="desc">Clásico de cocina madrileña con callos, lengua y riñones en carta.</div>
+        <div class="actions">
+          <a href="https://www.google.com/maps/search/?api=1&query=Calle%20de%20Fernando%20el%20Cat%C3%B3lico%2031%2C%2028015%20Madrid" target="_blank" rel="noopener">Cómo llegar</a>
+        </div>
+      </div>
+    </div>
+    
+    <div class="card">
+      <img src="https://guiadelocio.es/madrid/wp-content/uploads/sites/2/2023/05/2021-06-29-640x360.png" alt="Bar El Guiso II">
+      <div class="content">
+        <h3>Bar El Guiso II</h3>
+        <div class="addr">Av. de Betanzos 37B, 28029 Madrid</div>
+        <div class="desc">Bar de barrio especializado en gallinejas y entresijos; raciones generosas.</div>
+        <div class="actions">
+          <a href="https://www.google.com/maps/search/?api=1&query=Av.%20de%20Betanzos%2037B%2C%2028029%20Madrid" target="_blank" rel="noopener">Cómo llegar</a>
+        </div>
+      </div>
+    </div>
+    
+  </div>
+</div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+  // Init map centered in Embajadores/Lavapiés
+  var map = L.map('map').setView([40.4085, -3.7008], 13);
+  L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+    maxZoom: 19,
+    attribution: '&copy; OpenStreetMap contributors'
+  }).addTo(map);
+
+  var places = [];
+
+  L.marker([40.4076, -3.71]).addTo(map).bindPopup("<b>Bar La Paloma</b><br>Calle de Toledo 85, 28005 Madrid<br><a href='https://www.google.com/maps/search/?api=1&query=Calle%20de%20Toledo%2085%2C%2028005%20Madrid' target='_blank' rel='noopener'>Cómo llegar</a>");
+
+  L.marker([40.4019, -3.7148]).addTo(map).bindPopup("<b>Casa Enriqueta</b><br>Calle del General Ricardos 19, 28019 Madrid<br><a href='https://www.google.com/maps/search/?api=1&query=Calle%20del%20General%20Ricardos%2019%2C%2028019%20Madrid' target='_blank' rel='noopener'>Cómo llegar</a>");
+
+  L.marker([40.3997, -3.713]).addTo(map).bindPopup("<b>El Mirador de San Isidro</b><br>Calle de Toledo 171, 28005 Madrid<br><a href='https://www.google.com/maps/search/?api=1&query=Calle%20de%20Toledo%20171%2C%2028005%20Madrid' target='_blank' rel='noopener'>Cómo llegar</a>");
+
+  L.marker([40.399, -3.6999]).addTo(map).bindPopup("<b>Los Chicos (Embajadores)</b><br>Calle de Embajadores 133, 28045 Madrid<br><a href='https://www.google.com/maps/search/?api=1&query=Calle%20de%20Embajadores%20133%2C%2028045%20Madrid' target='_blank' rel='noopener'>Cómo llegar</a>");
+
+  L.marker([40.403586, -3.701597]).addTo(map).bindPopup("<b>Freiduría de Gallinejas (Embajadores)</b><br>Calle de Embajadores 84, 28012 Madrid<br><a href='https://www.google.com/maps/search/?api=1&query=Calle%20de%20Embajadores%2084%2C%2028012%20Madrid' target='_blank' rel='noopener'>Cómo llegar</a>");
+
+  L.marker([40.4033, -3.7028]).addTo(map).bindPopup("<b>Casquería Luis (Mercado de Sta. María de la Cabeza)</b><br>P.º de Sta. María de la Cabeza 41, 28045 Madrid<br><a href='https://www.google.com/maps/search/?api=1&query=P.%C2%BA%20de%20Sta.%20Mar%C3%ADa%20de%20la%20Cabeza%2041%2C%2028045%20Madrid' target='_blank' rel='noopener'>Cómo llegar</a>");
+
+  L.marker([40.4391, -3.7038]).addTo(map).bindPopup("<b>La Tasquería (experiencia gourmet)</b><br>Calle de Modesto Lafuente 82, 28003 Madrid<br><a href='https://www.google.com/maps/search/?api=1&query=Calle%20de%20Modesto%20Lafuente%2082%2C%2028003%20Madrid' target='_blank' rel='noopener'>Cómo llegar</a>");
+
+  L.marker([40.4338, -3.7126]).addTo(map).bindPopup("<b>Casa Ricardo</b><br>Calle de Fernando el Católico 31, 28015 Madrid<br><a href='https://www.google.com/maps/search/?api=1&query=Calle%20de%20Fernando%20el%20Cat%C3%B3lico%2031%2C%2028015%20Madrid' target='_blank' rel='noopener'>Cómo llegar</a>");
+
+  L.marker([40.4782, -3.7027]).addTo(map).bindPopup("<b>Bar El Guiso II</b><br>Av. de Betanzos 37B, 28029 Madrid<br><a href='https://www.google.com/maps/search/?api=1&query=Av.%20de%20Betanzos%2037B%2C%2028029%20Madrid' target='_blank' rel='noopener'>Cómo llegar</a>");
+
+</script>
+<footer class="container">
+  <p>Hecho con ❤️ para una ruta castiza. Última actualización: octubre 2025.</p>
+</footer>
+</body>
+</html>
